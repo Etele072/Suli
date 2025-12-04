@@ -1,0 +1,11 @@
+H:\C#Robin\tedasetele_1120\bin\Debug\tedasetele_1120.exe.config
+H:\C#Robin\tedasetele_1120\bin\Debug\tedasetele_1120.exe
+H:\C#Robin\tedasetele_1120\bin\Debug\tedasetele_1120.pdb
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.csproj.AssemblyReference.cache
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.Form1.resources
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.Properties.Resources.resources
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.csproj.GenerateResource.cache
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.csproj.CoreCompileInputs.cache
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.exe
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.pdb
+H:\C#Robin\tedasetele_1120\obj\Debug\tedasetele_1120.exe.config

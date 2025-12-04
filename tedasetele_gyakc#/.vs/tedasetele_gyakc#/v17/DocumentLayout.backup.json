@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\C#Robin\\tedasetele_gyakc#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBB3C1A-2259-4269-AEE5-F30C84E9D9DB}|tedasetele_gyakc#\\tedasetele_gyakc#.csproj|h:\\c#robin\\tedasetele_gyakc#\\tedasetele_gyakc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DBB3C1A-2259-4269-AEE5-F30C84E9D9DB}|tedasetele_gyakc#\\tedasetele_gyakc#.csproj|solutionrelative:tedasetele_gyakc#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBB3C1A-2259-4269-AEE5-F30C84E9D9DB}|tedasetele_gyakc#\\tedasetele_gyakc#.csproj|h:\\c#robin\\tedasetele_gyakc#\\tedasetele_gyakc#\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DBB3C1A-2259-4269-AEE5-F30C84E9D9DB}|tedasetele_gyakc#\\tedasetele_gyakc#.csproj|solutionrelative:tedasetele_gyakc#\\auto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Auto.cs",
+              "DocumentMoniker": "H:\\C#Robin\\tedasetele_gyakc#\\tedasetele_gyakc#\\Auto.cs",
+              "RelativeDocumentMoniker": "tedasetele_gyakc#\\Auto.cs",
+              "ToolTip": "H:\\C#Robin\\tedasetele_gyakc#\\tedasetele_gyakc#\\Auto.cs",
+              "RelativeToolTip": "tedasetele_gyakc#\\Auto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:58:16.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\C#Robin\\tedasetele_gyakc#\\tedasetele_gyakc#\\Program.cs",
+              "RelativeDocumentMoniker": "tedasetele_gyakc#\\Program.cs",
+              "ToolTip": "H:\\C#Robin\\tedasetele_gyakc#\\tedasetele_gyakc#\\Program.cs",
+              "RelativeToolTip": "tedasetele_gyakc#\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwDgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T07:06:28.589Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

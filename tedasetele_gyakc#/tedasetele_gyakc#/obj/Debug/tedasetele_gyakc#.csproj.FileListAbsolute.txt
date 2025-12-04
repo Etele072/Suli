@@ -1,0 +1,7 @@
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\bin\Debug\tedasetele_gyakc#.exe.config
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\bin\Debug\tedasetele_gyakc#.exe
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\bin\Debug\tedasetele_gyakc#.pdb
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\obj\Debug\tedasetele_gyakc#.csproj.AssemblyReference.cache
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\obj\Debug\tedasetele_gyakc#.csproj.CoreCompileInputs.cache
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\obj\Debug\tedasetele_gyakc#.exe
+H:\C#Robin\tedasetele_gyakc#\tedasetele_gyakc#\obj\Debug\tedasetele_gyakc#.pdb

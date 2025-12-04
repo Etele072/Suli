@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\C#Robin\\hotdog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|h:\\c#robin\\hotdog\\hotdog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|solutionrelative:hotdog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|h:\\c#robin\\hotdog\\stand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|solutionrelative:stand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|h:\\c#robin\\hotdog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|h:\\c#robin\\hotdog\\evirsli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE22681-98C3-48CA-B41B-1A14C23734D4}|hotdog.csproj|solutionrelative:evirsli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stand.cs",
+              "DocumentMoniker": "H:\\C#Robin\\hotdog\\Stand.cs",
+              "RelativeDocumentMoniker": "Stand.cs",
+              "ToolTip": "H:\\C#Robin\\hotdog\\Stand.cs",
+              "RelativeToolTip": "Stand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:33:40.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Hotdog.cs",
+              "DocumentMoniker": "H:\\C#Robin\\hotdog\\Hotdog.cs",
+              "RelativeDocumentMoniker": "Hotdog.cs",
+              "ToolTip": "H:\\C#Robin\\hotdog\\Hotdog.cs",
+              "RelativeToolTip": "Hotdog.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowE0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:00:36.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EVirsli.cs",
+              "DocumentMoniker": "H:\\C#Robin\\hotdog\\EVirsli.cs",
+              "RelativeDocumentMoniker": "EVirsli.cs",
+              "ToolTip": "H:\\C#Robin\\hotdog\\EVirsli.cs",
+              "RelativeToolTip": "EVirsli.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:59:33.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\C#Robin\\hotdog\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "H:\\C#Robin\\hotdog\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:50:04.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
