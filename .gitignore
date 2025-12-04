@@ -1,0 +1,62 @@
+## Buildelt fájlok
+bin/
+obj/
+out/
+
+## User / IDE specifikus fájlok
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.pidb
+*.svd
+*.vsp
+*.pdb
+
+## Rider / VS Code / Visual Studio
+.vs/
+.idea/
+*.sln.docstates
+
+## csproj által generált fájlok
+*.cache
+*.dll
+*.exe
+*.dbmdl
+
+## NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# Ha local package restore van:
+project.lock.json
+project.fragment.lock.json
+
+## Logs
+*.log
+
+## Temporary / backup files
+*.tmp
+*.temp
+*.bak
+*.old
+
+## Publish mappa (ha nem akarod verziózni)
+publish/
+dist/
+
+## ASP.NET / Blazor specifikus
+appsettings.*.json   # Ha private config van (nem kötelező kihagyni)
+wwwroot/lib/
+node_modules/
+
+## Resharper
+_ReSharper*/
+*.DotSettings.user
+
+## Tests
+TestResults/
+*.coverage
+*.coveragexml
